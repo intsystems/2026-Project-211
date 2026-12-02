@@ -30,12 +30,10 @@
 
 ## Abstract
 
-Data complexity estimation is a relevant problem in data analysis. Existing methods often assume linear scaling of complexity with sample size, but this approach fails to account for the intrinsic structure of data lying on manifolds. To derive a measure of data complexity, we propose  the properties of diffusion models, which can be used to recover the geometry of the data distribution. The novelty lies in using score function field that defines a Riemannian metric; its Laplace–Beltrami heat kernel yields a positive semi-definite
-sample kernel that provides a powerful tool for constructing a data complexity measure and proving theorems about its properties.
+Data complexity estimation is an important problem in mathematics and machine learning, requiring measures that go beyond sample size to capture the underlying structure of data. We propose a theoretical construction of a data complexity measure that incorporates both the intrinsic geometry and the probability distribution of data. Our approach is based on diffusion on the manifold supporting the data. We establish fundamental properties expected of a complexity measure and relate the proposed construction to the geometry of the underlying manifold and the properties of the probability distribution supported on it. Existing methods for approximating diffusion processes, together with diffusion models that learn information about the data distribution, provide ways to estimate dataset complexity without prior knowledge of the underlying manifold. We also study the accuracy of these computational approaches theoretically and experimentally.
 
 Keywords:
-data complexity, diffusion models, intrinsic dimension, manifold learning, heat kernel, Laplace–Beltrami, score function, geometric deep learning
-
+dataset complexity, diffusion maps, score-based diffusion models, score vector fields, heat kernels, positive semidefinite kernels, log-determinant, Riemannian geometry, Ricci curvature, sampling density, manifold learning.
 ## Citation
 
 If you find our work helpful, please cite us.
